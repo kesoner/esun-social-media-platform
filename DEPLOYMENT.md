@@ -185,7 +185,7 @@
 DATABASE_PATH=/app/data/social_media.db
 
 # JWT 配置
-JWT_SECRET=your-super-secret-jwt-key-change-this-in-production-environment
+JWT_SECRET=請換成至少 32 字元的隨機字串
 JWT_EXPIRATION=86400000
 JWT_REFRESH_EXPIRATION=604800000
 
