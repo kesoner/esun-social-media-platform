@@ -77,8 +77,8 @@ springdoc:
     description: 玉山銀行後端工程師實作題 - RESTful API 文件
     version: 1.0.0
     contact:
-      name: 開發團隊
-      email: developer@esun.com
+      name: kesoner
+      email: kesoner666@gmail.com
 
 # 日誌配置
 logging:

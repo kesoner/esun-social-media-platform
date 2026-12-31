@@ -289,5 +289,5 @@ server {
 ### 聯絡支援
 
 如有部署問題，請聯絡開發團隊：
-- Email: dev-team@esunbank.com
-- 內部 Slack: #social-media-support
+- Email: kesoner666@gmail.com
+- GitHub Issues: https://github.com/kesoner/esun-social-media-platform/issues

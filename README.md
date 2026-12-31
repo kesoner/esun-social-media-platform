@@ -8,7 +8,7 @@
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk)
 ![H2 Database](https://img.shields.io/badge/H2-Database-1E90FF?style=for-the-badge&logo=h2)
 
-**企業級全端社群媒體平台 | 現代化架構 | 玉山銀行品牌設計**
+**企業級全端社群媒體平台 | 現代化架構 | 以玉山銀行為情境的技術實作**
 
 [🚀 快速開始](#-快速開始) • [📖 API 文件](#-api-文件) • [🏗️ 架構設計](#️-技術架構) • [🐳 Docker 部署](#-docker-部署)
 
@@ -18,7 +18,9 @@
 
 ## � 專案概述
 
-這是一個為**玉山銀行**打造的企業級社群媒體平台，採用現代化全端技術架構，展示了金融科技領域的最佳實踐。平台具備完整的使用者管理、內容發布、社交互動等核心功能，並融入玉山銀行的品牌視覺設計。
+這是一個以**玉山銀行**為情境的企業級社群媒體平台技術實作，採用現代化全端技術架構，展示了金融科技領域的最佳實踐。平台具備完整的使用者管理、內容發布、社交互動等核心功能，並參考玉山銀行的品牌色系設計介面。
+
+> 本專案為個人技術實作練習，並非玉山銀行官方產品，與玉山銀行無隸屬或合作關係。
 
 ### ✨ 核心特色
 
@@ -480,7 +482,7 @@ esun-social-media-platform/
 ### 🏢 專案資訊
 
 **開發者**: kesoner
-**組織**: 玉山銀行 E.SUN Bank
+**情境**: 玉山銀行後端工程師技術實作（非官方專案）
 **專案類型**: 後端工程師技術實作
 
 ### 📧 聯絡方式
@@ -501,7 +503,7 @@ esun-social-media-platform/
 
 <div align="center">
 
-**🏔️ 玉山銀行 E.SUN Bank - 專業金融科技解決方案**
+**🏔️ 以玉山銀行為情境的全端技術實作**
 
 *Built with ❤️ by kesoner*
 
@@ -581,7 +583,7 @@ test-integration.bat
 
 ## 📞 聯絡資訊
 如有任何問題或需要協助，請透過以下方式聯絡：
-- **Email**: dev-team@esunbank.com
+- **Email**: kesoner666@gmail.com
 - **GitHub Issues**: 在專案 Repository 中建立 Issue
 
 ---

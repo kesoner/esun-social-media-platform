@@ -337,6 +337,6 @@ mvn test
 
 ## 📞 聯絡資訊
 
-- **開發團隊**: dev-team@esun.com
-- **專案網站**: https://www.esunbank.com.tw
+- **開發者**: kesoner（kesoner666@gmail.com）
+- **專案網站**: https://github.com/kesoner/esun-social-media-platform
 - **授權**: MIT License
