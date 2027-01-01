@@ -34,10 +34,7 @@ public class SwaggerConfig {
                 .servers(List.of(
                     new Server()
                         .url("http://localhost:" + serverPort)
-                        .description("開發環境"),
-                    new Server()
-                        .url("https://api.socialmedia.esun.com")
-                        .description("正式環境")
+                        .description("開發環境")
                 ))
                 .addSecurityItem(new SecurityRequirement().addList("Bearer Authentication"))
                 .components(new Components()
@@ -95,9 +92,9 @@ public class SwaggerConfig {
                     """)
                 .version("1.0.0")
                 .contact(new Contact()
-                    .name("開發團隊")
-                    .email("dev-team@esun.com")
-                    .url("https://www.esunbank.com.tw"))
+                    .name("kesoner")
+                    .email("kesoner666@gmail.com")
+                    .url("https://github.com/kesoner/esun-social-media-platform"))
                 .license(new License()
                     .name("MIT License")
                     .url("https://opensource.org/licenses/MIT"));

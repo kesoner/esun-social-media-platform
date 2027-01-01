@@ -12,7 +12,7 @@ services:
     environment:
       - SPRING_PROFILES_ACTIVE=prod
       - DATABASE_PATH=/app/data/social_media.db
-      - JWT_SECRET=REMOVED_JWT_SECRET
+      - JWT_SECRET=${JWT_SECRET:?請在 .env 設定 JWT_SECRET}
       - JWT_EXPIRATION=86400000
       - JWT_REFRESH_EXPIRATION=604800000
     volumes:

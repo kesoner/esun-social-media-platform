@@ -185,7 +185,7 @@
 DATABASE_PATH=/app/data/social_media.db
 
 # JWT 配置
-JWT_SECRET=REMOVED_JWT_SECRET-environment
+JWT_SECRET=請換成至少 32 字元的隨機字串
 JWT_EXPIRATION=86400000
 JWT_REFRESH_EXPIRATION=604800000
 
@@ -289,5 +289,5 @@ server {
 ### 聯絡支援
 
 如有部署問題，請聯絡開發團隊：
-- Email: dev-team@esunbank.com
-- 內部 Slack: #social-media-support
+- Email: kesoner666@gmail.com
+- GitHub Issues: https://github.com/kesoner/esun-social-media-platform/issues
